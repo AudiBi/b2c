@@ -51,7 +51,7 @@
   "devDependencies": {
     "autocannon": "^8.0.0",
     "prisma": "6.19.3",
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.16",
     "typescript": "5.9.3"
   },
   "overrides": {
